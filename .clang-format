@@ -1,0 +1,27 @@
+BasedOnStyle: WebKit
+
+# Indentation.
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+
+# Braces and wrapping.
+BreakBeforeBraces: Allman
+BreakStringLiterals: false
+ColumnLimit: 100
+NamespaceIndentation: None
+
+# Functions and arguments.
+AlignAfterOpenBracket: BlockIndent
+AllowShortFunctionsOnASingleLine: All
+BinPackArguments: false
+BinPackParameters: false
+
+# Miscellaneous.
+AccessModifierOffset: -4
+BreakConstructorInitializers: AfterColon
+Cpp11BracedListStyle: true
+FixNamespaceComments: false
+PointerAlignment: Left
+SortIncludes: true
+SpacesInParentheses: false
